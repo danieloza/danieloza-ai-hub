@@ -4,6 +4,8 @@ SaaS-style model intelligence dashboard for comparing AI models by benchmark sco
 
 This project is a polished portfolio prototype inspired by model leaderboard workflows. It focuses on product UI quality, model evaluation UX, and practical decision-support surfaces for AI teams.
 
+![DANIELOZA AI Hub dashboard preview](docs/preview.png)
+
 ## What it shows
 
 - Size-aware model leaderboard
